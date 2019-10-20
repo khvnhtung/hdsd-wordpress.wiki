@@ -1,4 +1,4 @@
-B1: Trỏ chuột vào thanh Bài viết > Chuyện mục 
+B1: Trỏ chuột vào thanh Bài viết > Chuyên mục 
 ![](https://i.imgur.com/85ptpf0.png)
 B2:
 + 1: Tiêu đề của chuyên mục bạn muốn tạo
