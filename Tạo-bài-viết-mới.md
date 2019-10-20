@@ -1,0 +1,1 @@
+Ấn vào Bài viết -> Viết bài mới
