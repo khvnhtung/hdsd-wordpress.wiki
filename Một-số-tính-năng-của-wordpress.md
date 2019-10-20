@@ -1,0 +1,1 @@
+Giải thích về một số chức năng của wordpress
