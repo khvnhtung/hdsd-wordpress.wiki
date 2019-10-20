@@ -5,4 +5,5 @@ B2:
 + 2: Ghi không dấu, từ cách nhau bằng dấu "-" Vd: chuyên mục là Trường học thì đây phải điền là truong-hoc
 + 3: Chọn Không
 + 4: Giới thiệu chuyên mục này là về cái gì 
+Sau đó chọn Thêm chuyên mục.
 ![](https://i.imgur.com/ZIxRWU7.png)
